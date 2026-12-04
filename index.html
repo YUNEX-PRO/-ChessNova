@@ -3,60 +3,106 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>ChessNova — Play Chess</title>
+
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header class="navbar">
-        <div class="logo">♟ Chess<span>Nova</span></div>
+        <div class="logo">
+            <span class="logo-icon">♟</span>
+            Chess<span>Nova</span>
+        </div>
+
         <div class="nav-label">CHESS PLATFORM</div>
     </header>
 
     <main>
+
         <section class="hero">
-            <div class="badge">♔ THE NEXT MOVE IS YOURS</div>
 
-            <h1>Think. Play.<br><span>Win.</span></h1>
+            <div class="hero-content">
 
-            <p class="subtitle">
-                Открой для себя мир шахмат.<br>
-                Играй, развивайся и побеждай.
-            </p>
+                <div class="badge">
+                    ♔ ТВОЙ СЛЕДУЮЩИЙ ХОД
+                </div>
+
+                <h1>
+                    Шахматы.<br>
+                    <span>Твой путь к победе.</span>
+                </h1>
+
+                <p class="subtitle">
+                    Играй, развивайся и проверяй свои навыки.<br>
+                    Каждая партия — новый вызов.
+                </p>
+
+            </div>
 
             <div class="modes">
 
                 <div class="mode-card">
-                    <div class="mode-icon">🤖</div>
+
+                    <div class="mode-top">
+                        <div class="mode-icon">🤖</div>
+                        <span class="mode-tag">ТРЕНИРОВКА</span>
+                    </div>
+
                     <h2>Играть с ботом</h2>
-                    <p>Проверь свои навыки против искусственного интеллекта.</p>
+
+                    <p>
+                        Тренируйся против искусственного интеллекта.
+                        Выбирай сложность и совершенствуй свою игру.
+                    </p>
+
                     <button onclick="selectMode('bot')">
-                        Выбрать режим ↗
+                        Играть с ботом <span>→</span>
                     </button>
+
                 </div>
 
                 <div class="mode-card">
-                    <div class="mode-icon">♟</div>
+
+                    <div class="mode-top">
+                        <div class="mode-icon">♟</div>
+                        <span class="mode-tag">2 ИГРОКА</span>
+                    </div>
+
                     <h2>Играть вдвоём</h2>
-                    <p>Сразись с другом на одном устройстве.</p>
+
+                    <p>
+                        Пригласи друга и сыграйте партию
+                        на одном устройстве.
+                    </p>
+
                     <button onclick="selectMode('local')">
-                        Выбрать режим ↗
+                        Играть вдвоём <span>→</span>
                     </button>
+
                 </div>
 
             </div>
 
             <div class="coming-soon">
-                <span>✦</span> ONLINE MODE — COMING SOON
+                <span class="online-dot"></span>
+                ONLINE MODE <span class="soon-text">СКОРО</span>
             </div>
+
         </section>
+
     </main>
 
     <footer>
+        <div class="footer-logo">♟ ChessNova</div>
         <p>© 2026 ChessNova. All rights reserved.</p>
+        <span class="version">VERSION 1.1</span>
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>

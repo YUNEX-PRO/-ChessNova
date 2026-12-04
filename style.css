@@ -1,5 +1,5 @@
 /* =================================
-ОСНОВА
+   1. ОСНОВА
 ================================= */
 
 * {
@@ -10,162 +10,244 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #0b0d17;
-    color: white;
+    background: #302e2b;
+    color: #ffffff;
     min-height: 100vh;
 }
 
+button {
+    font-family: inherit;
+}
+
 .navbar {
-    height: 85px;
+    height: 76px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 0 9%;
-    border-bottom: 1px solid #202337;
+    background: #262421;
+    border-bottom: 1px solid #403d39;
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
     font-size: 25px;
     font-weight: bold;
 }
 
-.logo span {
-    color: #8b75ff;
+.logo-icon {
+    color: #81b64c;
+    font-size: 30px;
+}
+
+.logo span:last-child {
+    color: #81b64c;
 }
 
 .nav-label {
-    color: #858ba5;
-    font-size: 12px;
+    color: #aaa69e;
+    font-size: 11px;
     letter-spacing: 3px;
 }
 
 .back-button,
 .back-link {
-    color: #a99aff;
+    color: #81b64c;
     text-decoration: none;
     font-size: 14px;
 }
 
 /* =================================
-2. ГЛАВНАЯ СТРАНИЦА
+   2. ГЛАВНАЯ СТРАНИЦА
 ================================= */
 
 .hero {
     text-align: center;
-    padding: 85px 20px 60px;
+    padding: 75px 20px 65px;
+}
+
+.hero-content {
+    max-width: 750px;
+    margin: auto;
 }
 
 .badge {
     display: inline-block;
     padding: 10px 18px;
-    border: 1px solid #51458b;
-    border-radius: 30px;
-    color: #a99aff;
+    background: #3b3935;
+    border: 1px solid #57534c;
+    border-radius: 8px;
+    color: #b5d68c;
     font-size: 12px;
-    letter-spacing: 2px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
     margin-bottom: 28px;
 }
 
-h1 {
-    font-size: clamp(55px, 9vw, 95px);
-    line-height: 1.05;
-    letter-spacing: -4px;
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.12;
+    letter-spacing: -2px;
+    font-weight: 800;
 }
 
-h1 span {
-    background: linear-gradient(90deg, #8b75ff, #43b9ff);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+.hero h1 span {
+    color: #81b64c;
 }
 
 .subtitle {
-    color: #a3a8bd;
+    color: #b8b5ad;
     line-height: 1.8;
     font-size: 17px;
-    margin-top: 25px;
+    margin-top: 22px;
 }
+
+/* =================================
+   3. ИГРОВЫЕ КАРТОЧКИ
+================================= */
 
 .modes {
     display: flex;
     justify-content: center;
-    gap: 25px;
+    gap: 22px;
     flex-wrap: wrap;
-    margin: 60px auto 35px;
+    margin: 55px auto 35px;
     max-width: 850px;
 }
 
 .mode-card {
     width: 350px;
-    background: #141827;
-    border: 1px solid #292e45;
-    border-radius: 18px;
-    padding: 35px 28px;
+    background: #262421;
+    border: 1px solid #48443e;
+    border-radius: 12px;
+    padding: 28px;
     text-align: left;
-    transition: 0.3s;
+    transition: 0.25s ease;
 }
 
 .mode-card:hover {
-    transform: translateY(-7px);
-    border-color: #8170ff;
-    box-shadow: 0 10px 40px #6752ff20;
+    transform: translateY(-6px);
+    border-color: #81b64c;
+    box-shadow: 0 12px 35px #00000030;
+}
+
+.mode-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
 }
 
 .mode-icon {
-    font-size: 42px;
-    margin-bottom: 22px;
+    font-size: 43px;
+}
+
+.mode-tag {
+    background: #393d30;
+    color: #a6ca75;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 7px 10px;
+    border-radius: 5px;
 }
 
 .mode-card h2 {
-    font-size: 23px;
+    font-size: 24px;
     margin-bottom: 13px;
 }
 
 .mode-card p {
-    color: #999fb5;
-    line-height: 1.6;
-    min-height: 52px;
+    color: #aaa69e;
+    line-height: 1.65;
+    min-height: 75px;
     margin-bottom: 25px;
+    font-size: 14px;
 }
 
 .mode-card button {
     width: 100%;
-    padding: 14px;
-    background: linear-gradient(90deg, #755bff, #398cff);
+    padding: 15px;
+    background: #81b64c;
     border: none;
-    border-radius: 9px;
-    color: white;
+    border-radius: 7px;
+    color: #ffffff;
     font-size: 15px;
     font-weight: bold;
     cursor: pointer;
     transition: 0.2s;
 }
 
+.mode-card button span {
+    margin-left: 7px;
+    font-size: 18px;
+}
+
 .mode-card button:hover {
-    opacity: 0.85;
+    background: #95c65e;
     transform: scale(1.02);
 }
 
+/* =================================
+   4. ONLINE MODE
+================================= */
+
 .coming-soon {
-    color: #777e98;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #b0aca3;
     font-size: 12px;
     letter-spacing: 2px;
-    margin-top: 35px;
+    margin-top: 25px;
 }
 
-.coming-soon span {
-    color: #8b75ff;
+.online-dot {
+    width: 8px;
+    height: 8px;
+    background: #81b64c;
+    border-radius: 50%;
+    box-shadow: 0 0 9px #81b64c;
 }
 
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #666d85;
-    border-top: 1px solid #202337;
-    font-size: 13px;
+.soon-text {
+    color: #81b64c;
+    font-weight: bold;
 }
 
 /* =================================
-3. ИГРА ВДВОЁМ
+   5. FOOTER
+================================= */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 25px 9%;
+    color: #858078;
+    background: #262421;
+    border-top: 1px solid #403d39;
+    font-size: 12px;
+}
+
+.footer-logo {
+    color: #81b64c;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.version {
+    color: #81b64c;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* =================================
+   6. ИГРА ВДВОЁМ
 ================================= */
 
 .game-page {
@@ -183,11 +265,11 @@ footer {
 }
 
 .game-title span {
-    color: #8b75ff;
+    color: #81b64c;
 }
 
 .game-subtitle {
-    color: #999fb5;
+    color: #aaa69e;
     margin-bottom: 30px;
 }
 
@@ -202,11 +284,11 @@ footer {
     justify-content: space-between;
     gap: 10px;
     margin-bottom: 15px;
-    color: #b9b4ff;
+    color: #b5d68c;
 }
 
 /* =================================
-4. ШАХМАТНАЯ ДОСКА
+   7. ШАХМАТНАЯ ДОСКА
 ================================= */
 
 .chessboard {
@@ -216,8 +298,8 @@ footer {
     max-width: 480px;
     aspect-ratio: 1 / 1;
     margin: 25px auto;
-    border: 4px solid #292e45;
-    border-radius: 8px;
+    border: 4px solid #262421;
+    border-radius: 5px;
     overflow: hidden;
 }
 
@@ -234,15 +316,15 @@ footer {
 }
 
 .light-square {
-    background: #e8e0d5;
+    background: #eeeed2;
 }
 
 .dark-square {
-    background: #7888a8;
+    background: #769656;
 }
 
 /* =================================
-5. ШАХМАТНЫЕ ФИГУРЫ
+   8. ШАХМАТНЫЕ ФИГУРЫ
 ================================= */
 
 .piece,
@@ -255,7 +337,7 @@ footer {
 }
 
 .white-piece {
-    color: #FFFFFF !important;
+    color: #ffffff !important;
     -webkit-text-stroke: 0;
     text-shadow: 0 2px 3px #00000080;
 }
@@ -267,8 +349,8 @@ footer {
 }
 
 .selected-square {
-    background: #9c91ff !important;
-    outline: 3px solid #7057ff;
+    background: #baca44 !important;
+    outline: 3px solid #8fae35;
     outline-offset: -3px;
 }
 
@@ -276,14 +358,14 @@ footer {
     content: "";
     width: 25%;
     height: 25%;
-    background: #8b75ff;
+    background: #81b64c;
     border-radius: 50%;
     position: absolute;
-    opacity: 0.8;
+    opacity: 0.85;
 }
 
 /* =================================
-6. ШАХ
+   9. ШАХ
 ================================= */
 
 .check-king {
@@ -302,7 +384,7 @@ footer {
 }
 
 /* =================================
-7. РЕЗУЛЬТАТ ИГРЫ
+   10. РЕЗУЛЬТАТ ИГРЫ
 ================================= */
 
 .game-result {
@@ -317,12 +399,12 @@ footer {
 }
 
 .result-box {
-    background: #191e31;
-    border: 1px solid #8270ff;
-    border-radius: 18px;
+    background: #262421;
+    border: 1px solid #81b64c;
+    border-radius: 12px;
     padding: 35px 20px;
     width: 85%;
-    box-shadow: 0 0 40px #755bff35;
+    box-shadow: 0 0 35px #81b64c25;
 }
 
 .result-box h2 {
@@ -331,26 +413,26 @@ footer {
 }
 
 .result-box p {
-    color: #a3a8bd;
+    color: #aaa69e;
 }
 
 .restart-button {
     margin-top: 25px;
     padding: 14px 30px;
-    background: linear-gradient(90deg, #755bff, #398cff);
+    background: #81b64c;
     color: white;
     border: none;
-    border-radius: 9px;
+    border-radius: 7px;
     font-size: 16px;
     cursor: pointer;
 }
 
 .restart-button:hover {
-    opacity: 0.85;
+    background: #95c65e;
 }
 
 /* =================================
-8. МЕНЮ БОТА
+   11. МЕНЮ БОТА
 ================================= */
 
 .bot-menu {
@@ -366,14 +448,14 @@ footer {
 }
 
 .bot-menu h1 span {
-    color: #8b75ff;
+    color: #81b64c;
     background: none;
-    -webkit-text-fill-color: #8b75ff;
+    -webkit-text-fill-color: #81b64c;
 }
 
 .bot-subtitle {
     text-align: center;
-    color: #999fb5;
+    color: #aaa69e;
     margin: 15px 0 45px;
 }
 
@@ -393,9 +475,9 @@ footer {
     align-items: center;
     gap: 18px;
     padding: 17px;
-    background: #141827;
-    border: 1px solid #292e45;
-    border-radius: 12px;
+    background: #262421;
+    border: 1px solid #48443e;
+    border-radius: 9px;
     color: white;
     text-align: left;
     cursor: pointer;
@@ -404,7 +486,7 @@ footer {
 
 .difficulty > span {
     font-size: 22px;
-    color: #8b75ff;
+    color: #81b64c;
     font-weight: bold;
 }
 
@@ -414,18 +496,18 @@ footer {
 }
 
 .difficulty small {
-    color: #858ba5;
+    color: #aaa69e;
     margin-top: 5px;
 }
 
 .difficulty:hover,
 .difficulty.active {
-    border-color: #8b75ff;
-    background: #201d39;
+    border-color: #81b64c;
+    background: #353d2e;
 }
 
 /* =================================
-9. ВЫБОР ЦВЕТА
+   12. ВЫБОР ЦВЕТА
 ================================= */
 
 .color-options {
@@ -436,30 +518,30 @@ footer {
 .color-choice {
     flex: 1;
     padding: 17px;
-    background: #141827;
-    border: 1px solid #292e45;
-    border-radius: 10px;
+    background: #262421;
+    border: 1px solid #48443e;
+    border-radius: 9px;
     color: white;
     font-size: 16px;
     cursor: pointer;
 }
 
 .color-choice.active {
-    border-color: #8b75ff;
-    background: #201d39;
+    border-color: #81b64c;
+    background: #353d2e;
 }
 
 /* =================================
-10. КНОПКА НАЧАЛА ИГРЫ
+   13. КНОПКА НАЧАЛА ИГРЫ
 ================================= */
 
 .start-bot-button {
     width: 100%;
     margin-top: 35px;
     padding: 17px;
-    background: linear-gradient(90deg, #755bff, #398cff);
+    background: #81b64c;
     border: none;
-    border-radius: 10px;
+    border-radius: 8px;
     color: white;
     font-size: 17px;
     font-weight: bold;
@@ -467,11 +549,11 @@ footer {
 }
 
 .start-bot-button:hover {
-    opacity: 0.85;
+    background: #95c65e;
 }
 
 /* =================================
-11. ИГРА С БОТОМ
+   14. ИГРА С БОТОМ
 ================================= */
 
 .game-container {
@@ -491,12 +573,18 @@ footer {
 }
 
 /* =================================
-12. АДАПТИВНОСТЬ
+   15. АДАПТИВНОСТЬ
 ================================= */
 
 @media (max-width: 600px) {
+
     .navbar {
         padding: 0 20px;
+        height: 68px;
+    }
+
+    .logo {
+        font-size: 21px;
     }
 
     .nav-label {
@@ -505,15 +593,29 @@ footer {
     }
 
     .hero {
-        padding-top: 60px;
+        padding-top: 55px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+        letter-spacing: -1px;
+    }
+
+    .subtitle {
+        font-size: 15px;
     }
 
     .mode-card {
         width: 100%;
     }
 
-    h1 {
-        letter-spacing: -2px;
+    .mode-card p {
+        min-height: auto;
+    }
+
+    footer {
+        justify-content: center;
+        text-align: center;
     }
 
     .bot-menu {
